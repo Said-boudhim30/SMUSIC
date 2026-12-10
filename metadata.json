@@ -1,0 +1,6 @@
+{
+  "name": "SMUSIC",
+  "description": "Material You Music Streaming & Local Audio Player by SAID BOUDHIM",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
